@@ -14,7 +14,7 @@ on:
       threads:
         description: 'Her sunucuda kaç thread kullanılsın?'
         required: true
-        default: '10' # Her sunucu 10 thread açar
+        default: '10'
 
 jobs:
   ddos:
